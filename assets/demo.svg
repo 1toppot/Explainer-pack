@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="600" viewBox="0 0 1100 600" role="img">
+<title>Terminal demo: explainer-pack build turns a script into nine output files</title>
+<rect width="1100" height="600" rx="16" fill="#0d1526"/>
+<rect width="1100" height="52" rx="16" fill="#16223c"/>
+<circle cx="34" cy="26" r="9" fill="#e4572e"/>
+<circle cx="66" cy="26" r="9" fill="#f4c542"/>
+<circle cx="98" cy="26" r="9" fill="#2a9d8f"/>
+<text x="130" y="35" font-family="Consolas, Menlo, monospace" font-size="20" fill="#9fb6d9">explainer-pack - terminal</text>
+<g font-family="Consolas, Menlo, monospace" font-size="23">
+<text x="36" y="104" fill="#f4c542">$ explainer-pack build examples/english-script.md --out out</text>
+<text x="36" y="150" fill="#ffffff">Built explainer pack for: Why a "Limited Time" Offer</text>
+<text x="36" y="184" fill="#ffffff">Makes You Hurry</text>
+<text x="36" y="228" fill="#dbe7ff">Scenes: 5  Sentences: 21  Words: 248</text>
+<text x="36" y="262" fill="#dbe7ff">Estimated runtime: 1 min 39 sec</text>
+<text x="36" y="306" fill="#ffffff">Wrote 9 files to out:</text>
+<text x="60" y="346" fill="#9fb6d9">out/storyboard.md          out/chapters.txt</text>
+<text x="60" y="382" fill="#9fb6d9">out/subtitles.srt          out/thumbnail.svg</text>
+<text x="60" y="418" fill="#9fb6d9">out/subtitles.vtt          out/thumbnail-vertical.svg</text>
+<text x="60" y="454" fill="#9fb6d9">out/upload-pack.md         out/teleprompter.txt</text>
+<text x="60" y="490" fill="#9fb6d9">out/manifest.json</text>
+<text x="36" y="544" fill="#2a9d8f">Done in under a second. No network, no API key.</text>
+</g>
+</svg>
