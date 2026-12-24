@@ -1,0 +1,125 @@
+{
+  "tool": "explainer-pack",
+  "version": "1.0.0",
+  "title": "Why a \"Limited Time\" Offer Makes You Hurry",
+  "source": "english-script.md",
+  "words_per_minute": 150,
+  "word_count": 248,
+  "sentence_count": 21,
+  "scene_count": 5,
+  "estimated_duration_seconds": 99.2,
+  "estimated_duration": "1 min 39 sec",
+  "hook": "Why does a countdown timer make your heart beat faster?",
+  "tags": [
+    "why a \"limited time\" offer makes you hurry",
+    "dollars",
+    "timer",
+    "price",
+    "shop",
+    "time",
+    "offer",
+    "countdown",
+    "product",
+    "brain",
+    "jacket",
+    "explainer",
+    "explained",
+    "how it works",
+    "educational video"
+  ],
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The hook",
+      "start_seconds": 0.0
+    },
+    {
+      "time": "00:16",
+      "title": "The trick",
+      "start_seconds": 16.0
+    },
+    {
+      "time": "00:51",
+      "title": "Why it works",
+      "start_seconds": 51.6
+    },
+    {
+      "time": "01:09",
+      "title": "What to do instead",
+      "start_seconds": 69.6
+    },
+    {
+      "time": "01:25",
+      "title": "The takeaway",
+      "start_seconds": 85.2
+    }
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "title": "The hook",
+      "start_seconds": 0.0,
+      "end_seconds": 16.0,
+      "word_count": 40,
+      "sentence_count": 4,
+      "narration": "Why does a countdown timer make your heart beat faster? The product did not change. The price may not even be a bargain. But your brain treats a closing door very differently from an open one, and sellers know it.",
+      "visual_suggestion": "Large countdown timer on screen, ticking down as the narration describes the pressure (focus: countdown, timer)",
+      "on_screen_text": "The hook"
+    },
+    {
+      "index": 2,
+      "title": "The trick",
+      "start_seconds": 16.0,
+      "end_seconds": 51.6,
+      "word_count": 89,
+      "sentence_count": 7,
+      "narration": "Imagine two identical jackets. One shop says the jacket costs 60 dollars. The other shop says it costs 60 dollars, but only until midnight, and only three are left. Most people pick the second shop, even though the jacket and the price are exactly the same. Dr. Robert Cialdini, a psychology professor in the U.S., calls this the scarcity principle. When something feels rare, we assume it must be valuable. The feeling can arrive within a few short seconds, before careful thinking has a chance to catch up.",
+      "visual_suggestion": "Close-up of a price tag or receipt, then animate the numbers changing as the narration lands (focus: shop, jacket)",
+      "on_screen_text": "The trick"
+    },
+    {
+      "index": 3,
+      "title": "Why it works",
+      "start_seconds": 51.6,
+      "end_seconds": 69.6,
+      "word_count": 45,
+      "sentence_count": 3,
+      "narration": "Your brain is built to avoid loss. Missing out feels worse than gaining the same thing feels good, e.g. losing 10 dollars stings more than finding 10 dollars pleases. A deadline turns a calm choice into a race, and races are where mistakes happen.",
+      "visual_suggestion": "Balance-scale graphic: the loss side drops lower than the gain side as the comparison lands (focus: dollars, brain)",
+      "on_screen_text": "Why it works"
+    },
+    {
+      "index": 4,
+      "title": "What to do instead",
+      "start_seconds": 69.6,
+      "end_seconds": 85.2,
+      "word_count": 39,
+      "sentence_count": 4,
+      "narration": "First, pause for one full minute. Second, ask whether you wanted the item yesterday, before the timer appeared. Third, check the price in one other place. If the offer is real, it will usually survive those three small steps.",
+      "visual_suggestion": "Numbered step cards that appear one at a time and stay on screen (focus: first, pause)",
+      "on_screen_text": "What to do instead"
+    },
+    {
+      "index": 5,
+      "title": "The takeaway",
+      "start_seconds": 85.2,
+      "end_seconds": 99.2,
+      "word_count": 35,
+      "sentence_count": 3,
+      "narration": "Urgency is information about the seller, not about the product. The next time a timer starts counting down, let it. Your money should move at your speed, not at the speed of a countdown clock.",
+      "visual_suggestion": "Large countdown timer on screen, ticking down as the narration describes the pressure (focus: speed, urgency)",
+      "on_screen_text": "The takeaway"
+    }
+  ],
+  "outputs": [
+    "storyboard.md",
+    "subtitles.srt",
+    "subtitles.vtt",
+    "chapters.txt",
+    "thumbnail.svg",
+    "thumbnail-vertical.svg",
+    "upload-pack.md",
+    "teleprompter.txt",
+    "manifest.json"
+  ]
+}
