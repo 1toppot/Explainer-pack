@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Python ${{ matrix.python-version }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run the test suite
+        run: python -m unittest discover -s tests -v
+      - name: Clean install smoke test
+        shell: bash
+        run: |
+          python -m pip install .
+          explainer-pack --version
+          explainer-pack init smoke-video
+          explainer-pack check smoke-video/script.md
+          explainer-pack build smoke-video/script.md --out smoke-out
+          test -f smoke-out/storyboard.md
+          test -f smoke-out/subtitles.srt
+          test -f smoke-out/manifest.json
+          
